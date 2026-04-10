@@ -1,0 +1,10 @@
+
+*.exe
+*.dll
+
+
+.vscode/
+
+
+.DS_Store
+.codex
